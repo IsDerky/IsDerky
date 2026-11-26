@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:22c55e&height=170&section=header&text=Alex%20(Derky)&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Cloud%20%C2%B7%20DevOps%20%C2%B7%20Seguridad&descSize=16&descAlignY=58" alt="Alex (Derky)" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:22c55e&height=170&section=header&text=Alex%20(Derkyu)&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Cloud%20%C2%B7%20DevOps%20%C2%B7%20Seguridad&descSize=16&descAlignY=58" alt="Alex (Derkyu)" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1800&color=22C55E&center=true&vCenter=true&width=620&lines=Ingeniero+junior+en+NTT+DATA;Infraestructura%2C+automatizaci%C3%B3n+y+seguridad+defensiva;Servidor+propio+en+producci%C3%B3n+desde+2025" alt="Ingeniero junior en NTT DATA" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1800&color=22C55E&center=true&vCenter=true&width=620&lines=Ingeniero+junior;Infraestructura%2C+automatizaci%C3%B3n+y+seguridad+defensiva;Servidor+propio+en+producci%C3%B3n+desde+2025" alt="Ingeniero junior" />
 </p>
 
 <p align="center">
@@ -16,13 +16,13 @@
 
 ### Sobre mí
 
-Ingeniero junior en **NTT DATA** (Barcelona) y Técnico Superior en Administración de Sistemas Informáticos en Red (**ASIR**). Mi interés profesional se centra en la infraestructura: **DevOps, SRE y seguridad defensiva**.
+Ingeniero junior en Barcelona y Técnico Superior en Administración de Sistemas Informáticos en Red (**ASIR**). Mi interés profesional se centra en la infraestructura: **DevOps, SRE y seguridad defensiva**.
 
-Desde hace año y medio administro un servidor propio con criterios de producción. Aloja servidores de juegos, una aplicación web propia y un honeypot aislado de la red, y es el entorno donde pongo en práctica buena parte de lo que aprendo.
+Desde hace año y medio administro un servidor propio con criterios de producción. Aloja servidores de juego para amigos y conocidos, una aplicación web propia y un honeypot aislado de la red, y es el entorno donde pongo en práctica buena parte de lo que aprendo.
 
 - **Actualmente:** gestión de APIs con Apigee, integración continua con Jenkins y GitLab, y resolución de incidencias.
-- **En mi infraestructura:** copias de seguridad cifradas con simulacros de restauración, vigilancia externa y despliegues automáticos con rollback.
-- **Aprendiendo:** gestión de la configuración con Ansible e infraestructura como código con Terraform.
+- **En mi infraestructura:** copias de seguridad cifradas con simulacros de restauración, vigilancia externa, despliegues automáticos con rollback y toda la configuración en Ansible.
+- **Aprendiendo:** infraestructura como código con Terraform.
 
 ### Tecnologías
 
@@ -41,7 +41,7 @@ Desde hace año y medio administro un servidor propio con criterios de producci�
 **Desarrollo**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,nodejs,bun,nextjs,react,tailwind,prisma,postgres,sqlite&theme=dark" alt="Python, TypeScript, Node.js, Bun, Next.js, React, Tailwind, Prisma, PostgreSQL, SQLite" />
+  <img src="https://skillicons.dev/icons?i=rust,tauri,python,ts,nodejs,bun,nextjs,react,tailwind,prisma,postgres,sqlite&theme=dark" alt="Rust, Tauri, Python, TypeScript, Node.js, Bun, Next.js, React, Tailwind, Prisma, PostgreSQL, SQLite" />
 </p>
 
 <p>
@@ -58,6 +58,14 @@ Desde hace año y medio administro un servidor propio con criterios de producci�
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/IsDerky/kyu-terminal">kyu-terminal</a></h4>
+      Terminal para Windows y Linux con Claude Code integrado: espacios de trabajo con paneles divididos, un bloque por orden con su resultado y lo que tardó, editor propio y actualizaciones automáticas.
+      <br /><br />
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/IsDerky/homelab">homelab</a></h4>
       Arquitectura de mi servidor: red, seguridad, copias de seguridad con simulacros mensuales, vigilancia y CI/CD con runners propios. Incluye el rol de Ansible del honeypot.
       <br /><br />
@@ -65,6 +73,8 @@ Desde hace año y medio administro un servidor propio con criterios de producci�
       <img src="https://img.shields.io/badge/restic-4B5563?style=flat-square" />
       <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/IsDerky/cowrie-honeypot">cowrie-honeypot</a></h4>
       Honeypot SSH y Telnet en Docker, aislado por capas (usuario sin privilegios, sistema de archivos de solo lectura, iptables y systemd) y con una prueba de aislamiento que detiene el servicio si falla.
@@ -73,8 +83,6 @@ Desde hace año y medio administro un servidor propio con criterios de producci�
       <img src="https://img.shields.io/badge/iptables-555555?style=flat-square" />
       <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/IsDerky/asistente-ops">asistente-ops</a></h4>
       Bot de Discord para operar el servidor: recolector de estado, modelo de lenguaje con herramientas de solo lectura, acciones que requieren confirmación y vigilante externo en Cloudflare Workers, también definido en Terraform.
@@ -83,18 +91,10 @@ Desde hace año y medio administro un servidor propio con criterios de producci�
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" />
     </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/IsDerky/bentonime-showcase">bentonime</a></h4>
-      Aplicación web autoalojada con despliegue por versiones: copia de la base de datos antes de migrar, comprobación de salud y rollback automático.
-      <br /><br />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-    </td>
   </tr>
 </table>
 
-Otros proyectos: [oficina-pixel](https://github.com/IsDerky/oficina-pixel) (panel de estado del servidor en pixel-art), [bodycam-rp-overlay](https://github.com/IsDerky/bodycam-rp-overlay) y [portfolio](https://github.com/IsDerky/portfolio).
+Otros proyectos: [bentonime](https://github.com/IsDerky/bentonime-showcase) (aplicación web autoalojada con despliegue por versiones y rollback automático), [oficina-pixel](https://github.com/IsDerky/oficina-pixel) (panel de estado del servidor en pixel-art), [bodycam-rp-overlay](https://github.com/IsDerky/bodycam-rp-overlay) y [portfolio](https://github.com/IsDerky/portfolio).
 
 ### Actividad
 
