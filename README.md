@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alejandro-miguel-palacios-158b4a418/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:contact@derkyu.lol"><img src="https://img.shields.io/badge/Correo-22C55E?style=for-the-badge&logo=maildotru&logoColor=white" alt="Correo" /></a>
+  <a href="mailto:contact@derkyu.com"><img src="https://img.shields.io/badge/Correo-22C55E?style=for-the-badge&logo=maildotru&logoColor=white" alt="Correo" /></a>
   <a href="https://derkyu.com"><img src="https://img.shields.io/badge/derkyu.com-374151?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web" /></a>
 </p>
 
